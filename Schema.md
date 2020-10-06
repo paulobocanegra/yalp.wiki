@@ -1,5 +1,5 @@
 
-| Tables   |      Are      |  Cool |
+| Users   |      Are      |  Cool |
 |----------|:-------------:|------:|
 | user_id |  left-aligned | $1600 |
 | reviews |    centered   |   $12 |
