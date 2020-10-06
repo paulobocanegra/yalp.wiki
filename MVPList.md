@@ -42,5 +42,5 @@ Yalp
       Users can search for businesses through text to see that business' profile
 
 
-7. Production README (maybe)
+7. Production README 
 
