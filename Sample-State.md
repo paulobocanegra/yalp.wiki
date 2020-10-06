@@ -39,7 +39,7 @@
             body: "This place is great! Service is excellent and the food is to die for.",
             marks: 3,
             authorId: 11,
-          } 
+          }, 
           3: {
             id: 3,
             body: "My new favorite dessert spot!",
@@ -47,13 +47,6 @@
             authorId: 25,
            }, 
         },
-      3: {
-        id: 3,
-        owner_id: 25,
-        name: "",
-        reviews: {},
-        authorId: 11,
-      }
     },
   ui: {
     loading: true/false
