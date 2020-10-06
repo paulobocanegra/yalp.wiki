@@ -10,6 +10,7 @@
 | updated_at | datetime |    not null |
 
 
+
 **Reviews**
 | column name   |      data type      |  details |
 |----------|:-------------:|------:|
