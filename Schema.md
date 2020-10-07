@@ -2,7 +2,6 @@
 | column name   |      data type      |  details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key|
-| `owner_id` | integer |    not null, indexed, foreign key |
 | `name` |    string   |   	not null |
 | `bio` |    string   |   	not null |
 | `phone_number` |    string   |   	not null |
@@ -12,6 +11,7 @@
 | `updated_at` | datetime |    not null |
 
 
+
 **`reviews`**
 | column name   |      data type      |  details |
 |----------|:-------------:|------:|
@@ -19,11 +19,13 @@
 | `body` |    string   |   	not null |
 | `marks` |    integer   |   	not null |
 | `author_id` | integer |    not null, indexed, foreign key |
+| `business_id` | integer |    not null, indexed, foreign key |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime |    not null |
 
-author_id references users
-index on author_id
+* `business_id` references to the business where the review is shown, indexed
+* `author_id` references to the user who wrote the review, indexed
+
 
 **`users`**
 | column name   |      data type      |  details |
@@ -36,19 +38,22 @@ index on author_id
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime |    not null |
 
-index on username, unique: true
-index on email, unique: true
-index on session_token, unique: true
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
 
 
 **`marks`**
 | column name   |      data type      |  details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key|
-| `liker_id` |    integer   |   	not null, indexed, foreign key |
+| `marker_id` |    integer   |   	not null, indexed, foreign key |
+| `review_id` |    integer   |   	not null, indexed, foreign key |
 | `type` | integer |    not null |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime |    not null |
 
+* `marker_id` references to the user who marked the review, indexed
+* `review_id` references to the review that has been marked, indexed
 
 
