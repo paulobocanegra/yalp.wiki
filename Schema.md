@@ -1,15 +1,18 @@
-**Business**
+**`business`**
 | column name   |      data type      |  details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key|
 | `owner_id` | integer |    not null, indexed, foreign key |
 | `name` |    string   |   	not null |
+| `bio` |    string   |   	not null |
+| `phone_number` |    string   |   	not null |
 | `location` |    string   |   	not null |
+| `hours` |    string   |   	not null |
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime |    not null |
 
 
-**Reviews**
+**`reviews`**
 | column name   |      data type      |  details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key|
@@ -22,7 +25,7 @@
 author_id references users
 index on author_id
 
-**Users**
+**`users`**
 | column name   |      data type      |  details |
 |----------|:-------------:|------:|
 | `id` | integer |    not null, primary key |
@@ -38,7 +41,7 @@ index on email, unique: true
 index on session_token, unique: true
 
 
-**Marks**
+**`marks`**
 | column name   |      data type      |  details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key|
