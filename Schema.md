@@ -4,6 +4,7 @@
 | `id` |  integer | not null, primary key|
 | `name` |    string   |   	not null |
 | `bio` |    string   |   	not null |
+| `rating` |    integer   |   	not null |
 | `phone_number` |    string   |   	not null |
 | `location` |    string   |   	not null |
 | `hours` |    string   |   	not null |
@@ -38,10 +39,10 @@
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime |    not null |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
-
+* index on `username`, unique: true
+* index on `email`, unique: true
+* index on `session_token`, unique: true
+ 
 
 **`marks`**
 | column name   |      data type      |  details |
