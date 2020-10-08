@@ -20,3 +20,5 @@
 ### `marks`
 * `POST /api/reviews/:review_id/marks` - marks a review
 * `DELETE /api/reviews/:review_id/marks` - unmarks a review
+
+Note: marks does not include a GET route because we will have these routes render the api/reviews/show.json.jbuilder view. See Sample State.
