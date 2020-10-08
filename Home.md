@@ -1,4 +1,6 @@
-Welcome to the yalp wiki!
+##  Welcome to the yalp wiki!
+### _This project is a clone of the well known web app 'yelp'._
+
 
 ## Yalp Design Documents
 
