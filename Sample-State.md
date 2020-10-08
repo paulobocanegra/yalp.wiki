@@ -4,19 +4,18 @@
     users: {
       11: {
         id: 11,
-        username: "Karen", 
+        userName: "Karen", 
         email: "bring_me_the_manager@awfulreviews.com"
       },
       25: {
         id: 25,
-        username: "Crystal",
+        userName: "Crystal",
         email: "gucci_flops@notips.com"
-      }
-    },
-  businesses: {
+      },
+   businesses: {
       1: {
         id: 1,
-        owner_id: 11,
+        ownerId: 11,
         name: "For Shore.",
         marks: 3,
         reviews: {
@@ -31,7 +30,7 @@
       },
       2: {
         id: 2,
-        owner_id: 25,
+        ownerId: 25,
         name: "Heaven CupCakes",
         reviews: {
           1: {
@@ -47,6 +46,7 @@
             authorId: 25,
            }, 
         },
+      },
     },
   ui: {
     loading: true/false
