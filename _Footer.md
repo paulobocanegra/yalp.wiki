@@ -1,0 +1,1 @@
+Note: marks does not include a GET route because we will have these routes render the api/reviews/show.json.jbuilder view. See Sample State.
