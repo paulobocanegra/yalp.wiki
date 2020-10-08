@@ -18,13 +18,15 @@
         id: 1,
         ownerId: 11,
         name: "For Shore.",
+        bio: "Best Seafood in Town."
         marks: 3,
-        authorId: 11,
       },
       2: {
         id: 2,
         ownerId: 25,
         name: "Heaven CupCakes",
+        bio: "Angel made CupCakes that will take you to heaven."
+        marks: 3,
       },
      },
     reviews: {
