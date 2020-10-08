@@ -1,0 +1,19 @@
+* `/`
+     - `Splash`
+* `/login`
+    - SessionForm
+* `/signup`
+    - `SessionForm`
+*  `/feed`
+    - `BusinessIndex`
+       - `BusinessIndexItem`
+* `/users/:userId`
+    - `ProflieComponent`
+    - `ReviewIndex`
+       - `ReviewIndexItem`
+* `/reviews/new`
+   - `ReviewForm`
+*  `/reviews/:reviewId`
+   - `ReviewShow`
+* `/reviews/:reviewId/edit`
+   - `ReviewForm`
