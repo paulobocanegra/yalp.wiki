@@ -4,16 +4,16 @@
     - `SessionForm`
 * `/signup`
     - `SessionForm`
-*  `/feed`
-    - `BusinessIndex`
-       - `BusinessIndexItem`
+*  `/search`
+    - `BusinessesIndex`
+       - `BusinessesIndexItem`
+* `/business/:id`
+    - `BusinessesShow`
 * `/users/:userId`
     - `ProflieComponent`
     - `ReviewIndex`
        - `ReviewIndexItem`
-* `/reviews/new`
-   - `ReviewForm`
-*  `/reviews/:reviewId`
-   - `ReviewShow`
-* `/reviews/:reviewId/edit`
-   - `ReviewForm`
+* `/api/marks`
+    - `MarksIndex`
+* `/api/marks/:id`
+    - `MarksShow`
