@@ -13,7 +13,4 @@
        - `ReviewIndexItem`
 * `/users/:userId`
     - `ProflieComponent`
-* `/api/marks`
-    - `MarksIndex`
-* `/api/marks/:id`
-    - `MarksShow`
+
