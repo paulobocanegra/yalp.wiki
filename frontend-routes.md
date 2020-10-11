@@ -9,10 +9,10 @@
        - `BusinessesIndexItem`
 * `/business/:id`
     - `BusinessesShow`
-* `/users/:userId`
-    - `ProflieComponent`
     - `ReviewIndex`
        - `ReviewIndexItem`
+* `/users/:userId`
+    - `ProflieComponent`
 * `/api/marks`
     - `MarksIndex`
 * `/api/marks/:id`
