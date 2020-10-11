@@ -1,8 +1,7 @@
-##  Welcome to the yalp wiki!
-### _This project is a clone of the well known web app 'yelp'._
+###  Welcome to the yalp wiki!
 
 
-## Yalp Design Documents
+### Yalp Design Documents
 
 * [MVPList](https://github.com/paulobocanegra/yalp/wiki/MVPList)
 * [Backend Routes](https://github.com/paulobocanegra/yalp/wiki/backend-routes)
