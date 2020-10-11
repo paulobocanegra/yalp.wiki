@@ -14,9 +14,9 @@
 ### 3. Businesses (10/15/2020, 2 days)
 
 * Each Business will have a show page.
-* Business will have all it's information listed (description, address, hours).
-* Business will Display all it's reviews.
-* Business will have buttons to Write Review, Add Photo, Share Page, and Save.
+* Businesses will have all their information listed (description, address, hours).
+* Businesses will Display all their reviews.
+* Businesses Show page will have buttons to Write Review, Add Photo, Share Page, and Save.
 
 ### 4. Reviews (10/17/2020, 2 days)
 
@@ -25,7 +25,7 @@
 * Logged in users can edit existing reviews.
 * Logged in users can comment on existing reviews.
 
-### 5. Search Business (10/18/2020, 1 days)
+### 5. Search Businesses (10/18/2020, 1 days)
 
 * Users can search for businesses through text to see that business' profile.
 * Users can filter by the type of business they are looking for a more precise search.
