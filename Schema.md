@@ -26,7 +26,7 @@
 
 * `business_id` references to the businesses table
 * `author_id` references to the users table
-* index on `business_id`, `author_id`
+* index on [`:business_id`, `:author_id`]
 
 
 **`users`**
@@ -57,5 +57,5 @@
 
 * `marker_id` references to the users table indexed
 * `review_id` references to the reviews table
-* index on `marker_id`, `review_id`
+* index on [`:marker_id`, `:review_id`]
 
