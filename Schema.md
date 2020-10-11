@@ -24,8 +24,9 @@
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime |    not null |
 
-* `business_id` references to the business where the review is shown, indexed
-* `author_id` references to the user who wrote the review, indexed
+* `business_id` references to the businesses table
+* `author_id` references to the users table
+* index on `business_id`, `author_id`
 
 
 **`users`**
@@ -39,9 +40,9 @@
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime |    not null |
 
-* index on `username`, unique: true
-* index on `email`, unique: true
-* index on `session_token`, unique: true
+* index on `username`, `unique: true`
+* index on `email`, `unique: true`
+* index on `session_token`, `unique: true`
  
 
 **`marks`**
@@ -54,7 +55,7 @@
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime |    not null |
 
-* `marker_id` references to the user who marked the review, indexed
-* `review_id` references to the review that has been marked, indexed
-
+* `marker_id` references to the users table indexed
+* `review_id` references to the reviews table
+* index on `marker_id`, `review_id`
 
