@@ -1,3 +1,6 @@
+### Welcome to yalp!
+### _This project is a clone of the well known web app 'yelp'._
+
 # Yalp
 
 ### 1. Hosting on Heroku
