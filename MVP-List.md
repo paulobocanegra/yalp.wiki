@@ -1,5 +1,5 @@
 ### Welcome to yalp!
-### _yalp is a web app that allows users to find businesses in the area of preference. In addition, the user can check the information about a business, read what others have to say about their experience, write reviews about it, and post them for other users to see. It's meant to replicate the behavior of the well known web app 'yelp'._
+_yalp is a web app that allows users to find businesses in the area of preference. In addition, the user can check the information about a business, read what others have to say about their experience, write reviews about it, and post them for other users to see. It's meant to replicate the behavior of the well known web app 'yelp'._
 # Yalp
 
 ### 1. Hosting on Heroku (10/11/2020, 0.5 days)
@@ -33,6 +33,8 @@
 
 * The map will allow users to find the exact location of the business through Google Maps.
 
+### 7. Production README (10/24/2020, 0.5 day)
+
 ### Bonus. Dashboard and Profile (10/21/2020, 2 days) 
 
 * Businesses have a private dashboard of other user's reviews.
@@ -44,5 +46,5 @@
 * The Mark count is displayed for each Mark.
 
 
-### 7. Production README (10/24/2020, 0.5 day)
+
 
