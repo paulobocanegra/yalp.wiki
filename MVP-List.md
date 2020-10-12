@@ -33,16 +33,16 @@
 
 * The map will allow users to find the exact location of the business through Google Maps.
 
-### 7. Dashboard and Profile (10/21/2020, 2 days)
+### Bonus. Dashboard and Profile (10/21/2020, 2 days) 
 
 * Businesses have a private dashboard of other user's reviews.
 * Users have a public profile of their own reviews.
 
-### 8. Marks (10/23/2020, 2 days)
+### Bonus. Marks (10/23/2020, 2 days) 
 
 * Logged in users can Mark reviews as funny, cool, or useful.
 * The Mark count is displayed for each Mark.
 
 
-### 9. Production README (10/24/2020, 0.5 day)
+### 7. Production README (10/24/2020, 0.5 day)
 
