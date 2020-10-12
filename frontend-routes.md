@@ -12,5 +12,5 @@
     - `ReviewIndex`
        - `ReviewIndexItem`
 * `/users/:userId`
-    - `ProflieComponent`
+    - `ProfileComponent`
 
