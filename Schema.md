@@ -24,9 +24,9 @@
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime |    not null |
 
-* `business_id` references to the businesses table
-* `author_id` references to the users table
-* index on [`:business_id`, `:author_id`]
+* `business_id` references to the `businesses` table
+* `author_id` references to the `users` table
+* index on `[:business_id, :author_id]`
 
 
 **`users`**
@@ -40,9 +40,9 @@
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime |    not null |
 
-* index on `username`, `unique: true`
-* index on `email`, `unique: true`
-* index on `session_token`, `unique: true`
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
  
 
 **`marks`**
@@ -55,7 +55,7 @@
 | `created_at` | datetime |    not null |
 | `updated_at` | datetime |    not null |
 
-* `marker_id` references to the users table indexed
-* `review_id` references to the reviews table
-* index on [`:marker_id`, `:review_id`]
+* `marker_id` references to the `users` table indexed
+* `review_id` references to the `reviews` table
+* index on `[:marker_id, :review_id]`
 
