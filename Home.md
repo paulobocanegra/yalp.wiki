@@ -3,7 +3,7 @@
 
 ### Yalp Design Documents
 
-* [MVP List](https://github.com/paulobocanegra/yalp/wiki/MVPList)
+* [MVP List](https://github.com/paulobocanegra/yalp/wiki/MVP-List)
 * [Backend Routes](https://github.com/paulobocanegra/yalp/wiki/backend-routes)
 * [Frontend Routes](https://github.com/paulobocanegra/yalp/wiki/frontend-routes)
 * [Schema](https://github.com/paulobocanegra/yalp/wiki/Schema)
