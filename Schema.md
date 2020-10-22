@@ -18,7 +18,7 @@
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key|
 | `body` |    text   |   	not null |
-| `marks` |    integer   |   	not null |
+| `rating` |    integer   |   	not null |
 | `author_id` | integer |    not null, indexed, foreign key |
 | `business_id` | integer |    not null, indexed, foreign key |
 | `created_at` | datetime |    not null |
