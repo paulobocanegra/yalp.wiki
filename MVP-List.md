@@ -8,7 +8,7 @@ _Yalp is a web app that allows users to find businesses in the area of preferenc
 
 * Users can sign up, sign in, log out.
 * Users can use a demo login to try the site.
-* Users can't use certain features without logging in (creating chirps & likes).
+* Users can't use certain features without logging in (creating reviews & marks).
 
 ### 3. Businesses (10/15/2020, 2 days)
 
