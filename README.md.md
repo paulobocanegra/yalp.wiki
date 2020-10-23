@@ -12,8 +12,8 @@
 <p align="center"> 🍋
   <a href="#technologies"> Technologies </a> 🍹 
   <a href="#key-features">Key Features </a> 🍅  
-  <a href="https://yalp-yalp.herokuapp.com/#/" target='_blank'> Live </a> 🌶  
-  <a href="#credits"> Credits </a>  
+  <a href="https://yalp-yalp.herokuapp.com/#/" target="_blank"> Live </a> 🌶  
+  <a href="#related"> Related </a>  
 </p>
 <br/>
 <p align="center">
@@ -36,6 +36,7 @@
       <li> HTML & CSS </li>
     </ul>
   </li>
+<br/>
 </ul>
 
 <h2 class="key-features">Key Features</h2>
@@ -63,6 +64,15 @@
   <li>Businesses can't pay to manipulate customer's reviews. The rating of a business is an accurate representation of what their customer's have to say about their experience.
   </li>
 </ul>
+
+<h2 class="related">Related</h2>
+<ul>
+    <ul> 
+      <li> <a href="https://www.linkedin.com/in/paulo-bocanegra-a89b641b9/" target="_blank">Developer</a> </li>
+    <li>you may also like: <a href="https://www.yelp.com/" target="_blank">yelp</a></li>
+    </ul>
+  </li>
+  <br/>
 
 
 
