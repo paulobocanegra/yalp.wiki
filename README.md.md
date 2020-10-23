@@ -11,18 +11,32 @@
 <p align="center">
   
 <p align="center"> 🍋
+  <a href="#how-to-use"> Technologies </a> 🍹 
   <a href="#key-features">Key Features </a> 🍅  
-  <a href="#how-to-use"> How To Use </a> 🍹 
   <a href="https://yalp-yalp.herokuapp.com/#/businesses/30" target='_blank'> Live </a> 🌶  
   <a href="#credits"> Credits </a>  
 </p>
 <br/>
 <p align="center">
-  <img src="https://github.com/paulobocanegra/yalp/blob/main/app/assets/images/readme_home.png"/>
+  <img src="https://github.com/paulobocanegra/yalp/blob/main/app/assets/images/readme_home1.png"/>
 </p>
-<h2>Key Features</h2>
+<h2>Technologies</h2>
 <ul>
-  <li></li>
+  <li>Backend:
+    <ul> 
+      <li> Ruby on Rails (2.5.1) </li>
+      <li> PostgreSQL as database </li>
+    </ul>
+  </li>
+  <br/>
+  <li>Frontend:
+    <ul> 
+      <li> AJAX </li>
+      <li> JavaScript </li>
+      <li> React-Redux </li>
+      <li> HTML & CSS </li>
+    </ul>
+  </li>
 </ul>
 
 
