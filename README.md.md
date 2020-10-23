@@ -17,6 +17,9 @@
   <a href="#credits"> Credits </a>  
 </p>
 <br/>
+<p align="center">
+  <img src="https://github.com/paulobocanegra/yalp/blob/main/app/assets/images/readme_home.png"/>
+</p>
 <h2>Key Features</h2>
 <ul>
   <li></li>
