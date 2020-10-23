@@ -1,5 +1,4 @@
-</br>
-<p align="center">
+<p align="center" style="padding-top:40px;">
   <img src="https://github.com/paulobocanegra/yalp/blob/main/app/assets/images/logo.png"/>
 </p>
 <h1 align="center">
