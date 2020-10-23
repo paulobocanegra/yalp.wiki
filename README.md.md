@@ -11,16 +11,16 @@
 <p align="center">
   
 <p align="center"> 🍋
-  <a href="#how-to-use"> Technologies </a> 🍹 
+  <a href="#technologies"> Technologies </a> 🍹 
   <a href="#key-features">Key Features </a> 🍅  
-  <a href="https://yalp-yalp.herokuapp.com/#/businesses/30" target='_blank'> Live </a> 🌶  
+  <a href="https://yalp-yalp.herokuapp.com/#/" target='_blank'> Live </a> 🌶  
   <a href="#credits"> Credits </a>  
 </p>
 <br/>
 <p align="center">
   <img src="https://github.com/paulobocanegra/yalp/blob/main/app/assets/images/readme_home1.png"/>
 </p>
-<h2>Technologies</h2>
+<h2 class="technologies">Technologies</h2>
 <ul>
   <li>Backend:
     <ul> 
@@ -39,6 +39,28 @@
   </li>
 </ul>
 
+<h2 class="key-features">Key Features</h2>
+<ul>
+  <li>User Auth:
+    <ul> 
+      <li> Users can create an account and sign in with their credentials </li>
+      <li> Their information is secured via encryption with BCrypt </li>
+      <li> If a user is not signed it will still be able to explore all businesses with a few restrictions as posting a review. </li>
+    </ul>
+  </li>
+  <br/>
+  <p align="center">
+    <img src="https://github.com/paulobocanegra/yalp/blob/main/app/assets/images/business-show.png"/>
+  </p>
+  <br/>
+  <li>Showing Businesses:
+    <ul> 
+      <li> Each business has a page where potential clients can read about other customer's experience and see four pictures from the specific business</li>
+      <li> Users can se the rating of each individual review, as well as the rating of the business, calculated by the average of customer's reviews </li>
+      <li> The location of the business will soon be connected to the Google Maps API to quickly get directions to the establishment</li>
+    </ul>
+  </li>
+</ul>
 
 
 
